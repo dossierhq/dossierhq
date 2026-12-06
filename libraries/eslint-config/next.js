@@ -9,7 +9,7 @@ import tsEslint from "typescript-eslint";
 
 /** @type {Linter.Config[]} */
 export default [
-  { ignores: [".next/"] },
+  { ignores: [".next/", ".vercel/"] },
   { files: ["**/*.{js,mjs,cjs,ts,jsx,tsx}"] },
   { languageOptions: { globals: { ...globals.browser, ...globals.node } } },
   { settings: { react: { version: "19.0.0" } } },
