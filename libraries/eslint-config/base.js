@@ -7,7 +7,7 @@ import tsEslint from "typescript-eslint";
 
 /** @type {Linter.Config[]} */
 export default [
-  { ignores: ["node_modules/", "coverage/", "lib/"] },
+  { ignores: ["node_modules/", "coverage/", "lib/", ".vercel/"] },
   { files: ["**/*.{js,mjs,cjs,ts}"] },
   { languageOptions: { globals: { ...globals.browser, ...globals.node } } },
   pluginJs.configs.recommended,
