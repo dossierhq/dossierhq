@@ -27,7 +27,7 @@
     "@dossierhq/eslint-config": "workspace:*",
     "@dossierhq/typescript-config": "workspace:*",
     "@types/node": "~26.6.6",
-    "eslint": "~10.14.0",
+    "eslint": "~10.16.0",
     "typescript": "~6.0.3"
   }
 }
