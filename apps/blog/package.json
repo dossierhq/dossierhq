@@ -30,7 +30,7 @@
     "@dossierhq/server": "workspace:*",
     "better-sqlite3": "~13.1.1",
     "codejar": "~5.0.0",
-    "lexical": "0.53.0",
+    "lexical": "0.54.0",
     "next": "16.5.1",
     "prismjs": "~1.30.0",
     "react": "19.3.1",
