@@ -21,7 +21,7 @@ services:
 
   db:
     # TODO switch back to official postgis image when arm64 is supported
-    image: ghcr.io/baosystems/postgis:18-3.6@sha256:4aa511a2eb5cf79b2f6309292ab5ba4dd64a43c42ddaadabc86de71bc6a81b64
+    image: ghcr.io/baosystems/postgis:19-3.7@sha256:15e6dc1beb7ab83c1f4774a48583d9e5224650e25902b11a73f0d1893dff5ee3
     restart: unless-stopped
     volumes:
       - postgres-data:/var/lib/postgresql/data
